@@ -1,6 +1,6 @@
 # ROS Noetic Serial Chain Manipulator #
 
-A guided workflow for designing & visualizing a 5-chain serial manipulator robot URDF, with EOL ROS Noetic, from an assigned kinematic diagram. The five-joint chain shown in this repository contains four revolute joints and one prismatic end-effector joint.
+A guided workflow for designing & visualizing a 5- DOF chain serial manipulator robot URDF, with EOL ROS Noetic, from an assigned kinematic diagram. The five-joint chain shown in this repository contains four revolute joints and one prismatic end-effector joint.
 
 This repository uses selected documentation to cover the steps of going from a kinematic diagram interpretation, to DH Parameter Table analysis, to URDF geometry mapping, and validating a design with RViz visualization.
 
